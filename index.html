@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion du Personnel</title>
+  <link rel="stylesheet" href="./STYLE.css">
+</head>
+<body>
+  </head>
+  <body>
+    <section>
+    <h1 style="color: #92fade;font-size:45px;">Gestion du Personnel</h1>
+    <div class="search-container">
+      <input type="text" id="search" placeholder="Rechercher un nom..." />
+    </div>
+    <div class="form-container">
+      <input type="hidden" id="edit-id">
+      <label>Nom :</label>
+      <input type="text" id="nom">
+      <label>Poste :</label>
+      <input type="text" id="poste">
+      <label>Photo :</label>
+      <input type="file" id="photo" accept="image/*">
+      <button onclick="savePerson()">Enregistrer</button>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Photo</th>
+          <th>Nom</th>
+          <th>Poste</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    </section>
+    <footer >
+      <p style="text-align: center; color:white;">© 2025 — Sadoudi Wiam</p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+
+</html

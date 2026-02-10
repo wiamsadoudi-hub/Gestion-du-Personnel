@@ -1,0 +1,107 @@
+ body {
+
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #012929;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      text-shadow: 2px 2px 5px rgba(1, 1, 20, 0.8);
+    }
+    .form-container,
+    .search-container {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 2px 2px 8px #ccc;
+      width: 650px;
+      margin: auto;
+      box-shadow: 2px 2px 5px rgba(26, 28, 177, 0.8);
+
+
+
+    }
+
+    input,
+    button,
+    select {
+      padding: 15px;
+      margin: 5px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      width: calc(100% - 20px);
+
+    }
+
+    button {
+      background: #16ac93;
+      color: rgb(0, 0, 0);
+      cursor: pointer;
+      width: 90px;
+
+
+    }
+
+
+    button:hover {
+      background: #013d26;
+      transform: rotate(15deg);
+      transition: 0.8s;
+    }
+
+
+    table {
+      width: 53%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 2px 2px 5px rgba(26, 28, 177, 0.8);
+      margin: auto;
+
+
+
+    }
+
+    th,
+    td {
+      padding: 5px;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+      width: 50px;
+
+    }
+
+    img.photo {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+    }
+
+    .actions button {
+      width: auto;
+      margin: 2px;
+      padding: 5px 10px;
+
+
+    }
+
+    .search-container {
+      margin-bottom: 20px;
+
+
+    }
+
+    .form-container {
+      margin-bottom: 25px;
+
+    }
+    section{
+      height:800px ;
+      border-radius: 15px;
+      background-color: #074e42;
+    }
